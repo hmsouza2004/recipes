@@ -18,13 +18,34 @@
   header.wrap { padding-top: 48px; padding-bottom: 8px; }
   h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.1; margin: 0; letter-spacing: -0.01em; }
   header p { color: var(--muted); margin: 10px 0 0; }
-  .search { position: relative; margin: 28px 0 16px; }
+  .toolbar { position: relative; display: flex; gap: 12px; margin: 28px 0 0; }
+  .search { position: relative; flex: 1; min-width: 0; }
   .search svg { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 20px; height: 20px; color: var(--muted); }
   .search input { width: 100%; min-height: 52px; padding: 12px 16px 12px 48px; font: inherit; font-size: 17px; color: var(--ink);
     background: var(--card); border: 1px solid #cfc6b8; border-radius: 12px; }
   .search input:focus { outline: 3px solid rgba(47,125,50,.25); border-color: var(--accent); }
-  .filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .filters-label { font-weight: 700; font-size: 14px; margin-right: 4px; }
+  .tags-btn { display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 16px; font: inherit; font-size: 16px;
+    font-weight: 700; color: var(--ink); background: var(--card); border: 1px solid #cfc6b8; border-radius: 12px; cursor: pointer; white-space: nowrap; }
+  .tags-btn:hover, .tags-btn[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); }
+  .tags-btn svg { width: 18px; height: 18px; }
+  .tags-btn .chev { transition: transform .15s; }
+  .tags-btn[aria-expanded="true"] .chev { transform: rotate(180deg); }
+  .badge { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 999px; background: var(--accent); color: var(--accent-ink);
+    font-size: 13px; display: inline-grid; place-items: center; }
+  .panel { position: absolute; z-index: 10; top: calc(100% + 8px); right: 0; width: min(560px, 100%); background: var(--card);
+    border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,.14); padding: 16px 18px; }
+  .panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .panel-head h2 { font-size: 16px; margin: 0; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; max-height: 50vh; overflow-y: auto; }
+  .panel-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .done { font: inherit; font-size: 15px; font-weight: 700; min-height: 40px; padding: 0 18px; border-radius: 10px; border: 0;
+    background: var(--accent); color: var(--accent-ink); cursor: pointer; }
+  .link-btn { font: inherit; font-size: 14px; background: none; border: 0; color: var(--accent); cursor: pointer; text-decoration: underline; padding: 8px 0; }
+  .active { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; min-height: 30px; padding: 2px 6px 2px 12px; border-radius: 999px;
+    background: #e8f3e8; color: var(--accent); border: 1px solid #bfdcbf; cursor: pointer; }
+  .pill span { font-size: 16px; line-height: 1; padding: 0 4px; }
+  .status-left { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
   .chip { font: inherit; font-size: 14px; min-height: 36px; padding: 6px 12px; border-radius: 999px; cursor: pointer;
     border: 1px solid var(--line); background: var(--card); color: var(--ink); }
   .chip .n { color: var(--muted); font-size: 12px; margin-left: 2px; }
@@ -54,20 +75,31 @@
 <body>
 <header class="wrap">
   <h1>Recipes</h1>
-  <p>2 recipes, each with a printable 3 × 5 recipe card. Search, or pick tags to narrow the list.</p>
+  <p>2 recipes, each with a printable 3 × 5 recipe card. Search, or open Tags to narrow the list.</p>
 </header>
 <main class="wrap">
+  <div class="toolbar">
   <div class="search" role="search">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     <label for="q" class="visually-hidden" style="position:absolute;left:-9999px">Search recipes</label>
-    <input id="q" type="search" placeholder="Search recipes, ingredients or tags" autocomplete="off">
+    <input id="q" type="search" placeholder="Search recipes" autocomplete="off">
   </div>
-  <div class="filters" aria-label="Filter by tag">
-    <span class="filters-label">Tags:</span>
-    <button type="button" class="chip" aria-pressed="false" data-tag="Comfort food">Comfort food <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Creamy">Creamy <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Italian sausage">Italian sausage <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Italian-American">Italian-American <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Main dish">Main dish <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="One pot">One pot <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Parmesan">Parmesan <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Pasta">Pasta <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Weeknight dinner">Weeknight dinner <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="30-minute meal">30-minute meal <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Boursin">Boursin <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Ditalini">Ditalini <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Dutch oven">Dutch oven <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Orecchiette">Orecchiette <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Skillet">Skillet <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Soup">Soup <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Soup season">Soup season <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Spinach">Spinach <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Sun-dried tomatoes">Sun-dried tomatoes <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Tomatoes">Tomatoes <span class="n">1</span></button>
+  <button type="button" class="tags-btn" id="tagsBtn" aria-expanded="false" aria-controls="tagPanel">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg>
+    Tags <span class="badge" id="badge" hidden></span>
+    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+  </button>
+  <div class="panel" id="tagPanel" role="dialog" aria-label="Filter by tag" hidden>
+    <div class="panel-head"><h2>Filter by tag</h2><span class="hint" style="color:var(--muted);font-size:13px">Pick one or more</span></div>
+    <div class="filters"><button type="button" class="chip" aria-pressed="false" data-tag="Comfort food">Comfort food <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Creamy">Creamy <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Italian sausage">Italian sausage <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Italian-American">Italian-American <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Main dish">Main dish <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="One pot">One pot <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Parmesan">Parmesan <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Pasta">Pasta <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Weeknight dinner">Weeknight dinner <span class="n">2</span></button><button type="button" class="chip" aria-pressed="false" data-tag="30-minute meal">30-minute meal <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Boursin">Boursin <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Ditalini">Ditalini <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Dutch oven">Dutch oven <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Orecchiette">Orecchiette <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Skillet">Skillet <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Soup">Soup <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Soup season">Soup season <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Spinach">Spinach <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Sun-dried tomatoes">Sun-dried tomatoes <span class="n">1</span></button><button type="button" class="chip" aria-pressed="false" data-tag="Tomatoes">Tomatoes <span class="n">1</span></button></div>
+    <div class="panel-foot">
+      <button type="button" class="link-btn" id="clearTags">Clear tags</button>
+      <button type="button" class="done" id="done">Show recipes</button>
+    </div>
+  </div>
   </div>
   <div class="status">
-    <span id="count" aria-live="polite"></span>
+    <div class="status-left"><span id="count" aria-live="polite"></span><div class="active" id="active"></div></div>
     <button type="button" class="clear" id="clear" hidden>Clear search and tags</button>
   </div>
   <ul class="grid" id="grid">
@@ -105,6 +137,29 @@
   var empty = document.getElementById('empty');
   var clear = document.getElementById('clear');
   var selected = new Set();
+  var btn = document.getElementById('tagsBtn');
+  var panel = document.getElementById('tagPanel');
+  var badge = document.getElementById('badge');
+  var active = document.getElementById('active');
+  function openPanel(open) {
+    panel.hidden = !open; btn.setAttribute('aria-expanded', open);
+    if (open) { var first = panel.querySelector('.chip:not(:disabled)'); if (first) first.focus(); }
+  }
+  btn.addEventListener('click', function () { openPanel(panel.hidden); });
+  document.getElementById('done').addEventListener('click', function () { openPanel(false); btn.focus(); });
+  document.addEventListener('click', function (ev) {
+    if (!panel.hidden && !panel.contains(ev.target) && !btn.contains(ev.target)) openPanel(false);
+  });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key === 'Escape' && !panel.hidden) { openPanel(false); btn.focus(); }
+  });
+  function setTag(t, on) {
+    if (on) selected.add(t); else selected.delete(t);
+    chips.forEach(function (c) { if (c.dataset.tag === t) c.setAttribute('aria-pressed', on); });
+  }
+  document.getElementById('clearTags').addEventListener('click', function () {
+    Array.from(selected).forEach(function (t) { setTag(t, false); }); update();
+  });
   items.forEach(function (li) { li._tags = JSON.parse(li.dataset.tags); });
 
   function matches(li, extraTag) {
@@ -118,10 +173,19 @@
   function update() {
     var shown = 0;
     items.forEach(function (li) { var ok = matches(li); li.hidden = !ok; if (ok) shown++; });
-    count.textContent = shown + (shown === 1 ? ' recipe' : ' recipes') +
-      (selected.size ? ' tagged ' + Array.from(selected).join(' + ') : '');
+    count.textContent = shown + (shown === 1 ? ' recipe' : ' recipes') + (selected.size ? ' with:' : '');
     empty.hidden = shown !== 0;
     clear.hidden = !q.value && selected.size === 0;
+    badge.hidden = selected.size === 0; badge.textContent = selected.size;
+    active.innerHTML = '';
+    Array.from(selected).forEach(function (t) {
+      var pb = document.createElement('button');
+      pb.type = 'button'; pb.className = 'pill'; pb.setAttribute('aria-label', 'Remove tag ' + t);
+      pb.textContent = t;
+      var x = document.createElement('span'); x.setAttribute('aria-hidden', 'true'); x.textContent = '×'; pb.appendChild(x);
+      pb.addEventListener('click', function () { setTag(t, false); update(); });
+      active.appendChild(pb);
+    });
     chips.forEach(function (c) {
       var t = c.dataset.tag, on = selected.has(t);
       var n = on ? shown : items.filter(function (li) { return matches(li, t); }).length;
