@@ -118,6 +118,8 @@ def page_html(r, png_b64, pdf_b64, photo_b64, font_reg=None, font_bold=None):
   .topnav a:hover {{ text-decoration: underline; }}
   header.hero {{ padding: 24px 0 32px; }}
   .hero-grid {{ display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 40px; align-items: center; }}
+  .photo-missing {{ aspect-ratio: 1 / 1; border-radius: 14px; border: 2px dashed var(--line); display: grid; place-items: center;
+    color: var(--muted); font-size: 15px; background: var(--card); }}
   .hero img {{ width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; display: block;
     box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.08); }}
   h1, h2 {{ font-family: inherit; font-weight: 700; line-height: 1.15; margin: 0; letter-spacing: -0.01em; }}
@@ -187,7 +189,7 @@ def page_html(r, png_b64, pdf_b64, photo_b64, font_reg=None, font_bold=None):
         <a class="btn secondary" href="#card">See the 3 × 5 card</a>
       </div>
     </div>
-    <img src="data:image/jpeg;base64,{photo_b64}" alt="{e(r['photo_alt'])}">
+    {('<img src="data:image/jpeg;base64,' + photo_b64 + '" alt="' + e(r['photo_alt']) + '">') if photo_b64 else '<div class="photo-missing" role="img" aria-label="Photo coming soon">Photo coming soon</div>'}
   </div>
 </header>
 <main class="wrap">
@@ -272,7 +274,7 @@ def main():
             print(slug, "overflow:", over)
             page.close()
             site = page_html(r, b64(CARDS / f"{slug}-recipe-card.png"), b64(CARDS / f"{slug}-recipe-card.pdf"),
-                             b64(HERE / r["photo"]))
+                             b64(HERE / r["photo"]) if r.get("photo") else None)
             (OUT / f"{slug}.html").write_text(site)
         browser.close()
     from index_build import build_index

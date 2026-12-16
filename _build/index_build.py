@@ -44,7 +44,7 @@ def build_index(recipes):
         cards.append(f"""
     <li class="recipe" data-tags="{e(json.dumps(r['tags']))}" data-search="{e(search_text)}">
       <a href="{e(r['slug'])}.html">
-        <img src="data:image/jpeg;base64,{thumb_b64(HERE / r['photo'])}" alt="{e(r['photo_alt'])}" loading="lazy">
+        {('<img src="data:image/jpeg;base64,' + thumb_b64(HERE / r['photo']) + '" alt="' + e(r['photo_alt']) + '" loading="lazy">') if r.get('photo') else '<div class="no-photo" role="img" aria-label="Photo coming soon">Photo coming soon</div>'}
         <div class="body">
           <h2>{e(r['title'])}</h2>
           <p class="by">{e(r['handle'])} · TikTok</p>
@@ -117,6 +117,8 @@ def build_index(recipes):
     border: 1px solid var(--line); border-radius: 14px; overflow: hidden; transition: box-shadow .15s, transform .15s; }}
   .recipe a:hover, .recipe a:focus-visible {{ box-shadow: 0 10px 28px rgba(0,0,0,.10); transform: translateY(-2px); }}
   .recipe img {{ width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }}
+  .no-photo {{ aspect-ratio: 4 / 3; display: grid; place-items: center; color: var(--muted); font-size: 14px;
+    background: repeating-linear-gradient(45deg, #f3eee6, #f3eee6 10px, #faf7f2 10px, #faf7f2 20px); }}
   .recipe .body {{ padding: 16px 18px 18px; }}
   .recipe h2 {{ font-size: 20px; line-height: 1.2; margin: 0; }}
   .recipe .by {{ color: var(--muted); font-size: 13px; margin: 4px 0 8px; }}

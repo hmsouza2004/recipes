@@ -625,5 +625,314 @@
         ]
       ]
     }
+  },
+  {
+    "slug": "shipwreck-casserole",
+    "title": "Shipwreck Casserole",
+    "photo": null,
+    "photo_alt": "",
+    "intro": "A Depression-era one-dish dinner: sliced onion, potatoes, raw ground beef and uncooked rice layered with crushed tomatoes and baked until it all melts together. Feeds 6 for about $6–7, per the creator.",
+    "creator": "SimmerDown",
+    "handle": "@simmerdown88",
+    "video_url": "https://www.tiktok.com/@simmerdown88/video/7717180112185183502",
+    "posted": "December 9, 2026",
+    "tags": [
+      "Casserole",
+      "Ground beef",
+      "Potatoes",
+      "Rice",
+      "Tomatoes",
+      "Budget",
+      "Depression-era",
+      "Vintage recipe",
+      "One dish",
+      "Oven-baked",
+      "Pantry staples",
+      "Comfort food",
+      "Main dish",
+      "Serves 6"
+    ],
+    "category": "Casserole",
+    "cuisine": "American",
+    "ingredients": [
+      "1 large onion, sliced into rings",
+      "3 medium potatoes, peeled and sliced thin",
+      "1 lb ground beef (raw)",
+      "½ cup uncooked long-grain rice",
+      "1 can (28 oz) crushed tomatoes, undrained",
+      "Salt, pepper and garlic powder"
+    ],
+    "directions_note": "",
+    "directions": [
+      [
+        "Heat the oven",
+        "to 350°F."
+      ],
+      [
+        "Layer.",
+        "Spread the onion rings in a baking dish, then the potatoes. Crumble the raw beef over the top and sprinkle on the rice."
+      ],
+      [
+        "Add tomatoes and season.",
+        "Pour the crushed tomatoes and all their juice over everything, then season with salt, pepper and garlic powder."
+      ],
+      [
+        "Bake.",
+        "Cover tightly with foil and bake 1½ hours, until the potatoes and rice are tender."
+      ]
+    ],
+    "citations": [
+      [
+        "APA 7",
+        "SimmerDown [@simmerdown88]. (2026, December 9). <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [Video]. TikTok. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+      ],
+      [
+        "MLA 9",
+        "SimmerDown [@simmerdown88]. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” <i>TikTok</i>, 9 Dec. 2026, www.tiktok.com/@simmerdown88/video/7717180112185183502. Accessed 16 Dec. 2026."
+      ],
+      [
+        "Chicago (bibliography)",
+        "SimmerDown (@simmerdown88). “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+      ],
+      [
+        "Chicago (footnote)",
+        "1. SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, December 9, 2026, https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+      ],
+      [
+        "Chicago (author-date)",
+        "SimmerDown (@simmerdown88). 2026. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+      ],
+      [
+        "Harvard",
+        "SimmerDown [@simmerdown88] (2026) <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [TikTok]. 9 December. Available at: https://www.tiktok.com/@simmerdown88/video/7717180112185183502 (Accessed: 16 December 2026)."
+      ],
+      [
+        "IEEE",
+        "[1] SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, Dec. 9, 2026. [Online Video]. Available: https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+      ],
+      [
+        "AMA 11",
+        "SimmerDown (@simmerdown88). shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish. TikTok. December 9, 2026. Accessed December 16, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+      ]
+    ],
+    "card": {
+      "credit": "SimmerDown (@simmerdown88) · TikTok",
+      "header": "Baking dish · oven at 350°F · serves 6",
+      "font": 12,
+      "ingredient_col": 236,
+      "ops": 3,
+      "rows": [
+        "1 large onion, sliced into rings",
+        "3 medium potatoes, peeled & sliced thin",
+        "1 lb ground beef (raw)",
+        "½ cup uncooked long-grain rice",
+        "1 can (28 oz) crushed tomatoes + juice",
+        "salt, pepper, garlic powder"
+      ],
+      "cells": [
+        [
+          1,
+          1,
+          4,
+          "layer in dish, in order"
+        ],
+        [
+          2,
+          1,
+          6,
+          "pour over; season"
+        ],
+        [
+          3,
+          1,
+          6,
+          "cover tight with foil; bake 1½ hr"
+        ]
+      ],
+      "blanks": [
+        [
+          1,
+          1,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "chili-cheese-dog-tater-tot-casserole",
+    "title": "Chili Cheese Dog Tater Tot Casserole",
+    "photo": "chili-cheese-dog-tater-tot-casserole.jpg",
+    "photo_alt": "Chili cheese dog tater tot casserole being served from the baking dish",
+    "intro": "Sliced hot dogs and a quick beef chili baked under a layer of crispy tater tots and sharp cheddar, all in one 9×13 dish. Prep 15 minutes, bake 30, serves 8.",
+    "creator": "Donna recipes",
+    "handle": "@donna.recipes",
+    "video_url": "https://www.tiktok.com/@donna.recipes/video/7716972148543245598",
+    "posted": "December 8, 2026",
+    "tags": [
+      "Casserole",
+      "Hot dogs",
+      "Ground beef",
+      "Chili",
+      "Tater tots",
+      "Cheddar",
+      "Cheesy",
+      "Oven-baked",
+      "One dish",
+      "45 minutes",
+      "Comfort food",
+      "Weeknight dinner",
+      "Main dish",
+      "Serves 8"
+    ],
+    "category": "Casserole",
+    "cuisine": "American",
+    "ingredients": [
+      "1 package (14–16 oz) all-beef hot dogs, sliced into ½-inch coins",
+      "1 lb lean ground beef",
+      "1 small yellow onion, finely diced",
+      "2 garlic cloves, minced",
+      "1 can (15 oz) chili beans in mild or medium chili sauce, undrained",
+      "1 can (15 oz) tomato sauce",
+      "1 tbsp chili powder",
+      "1 tsp ground cumin",
+      "½ tsp smoked paprika",
+      "½ tsp salt",
+      "¼ tsp black pepper",
+      "1 bag (32 oz) frozen tater tots",
+      "2 cups shredded sharp cheddar cheese"
+    ],
+    "directions_note": "",
+    "directions": [
+      [
+        "Heat the oven",
+        "to 375°F. Lightly grease a 9×13-inch baking dish."
+      ],
+      [
+        "Brown the beef.",
+        "Cook the ground beef with the onion and garlic in a large skillet over medium-high heat, breaking it up. Drain excess fat."
+      ],
+      [
+        "Make the chili.",
+        "Stir in the chili beans, tomato sauce, chili powder, cumin, smoked paprika, salt and pepper. Simmer 5 minutes."
+      ],
+      [
+        "Layer.",
+        "Spread the sliced hot dogs in the baking dish and spoon the chili evenly over them."
+      ],
+      [
+        "Top.",
+        "Arrange the frozen tater tots in a single layer over the chili and sprinkle with the cheddar."
+      ],
+      [
+        "Bake",
+        "30 minutes, until bubbly and the tots are golden and crisp. Rest 5 minutes before serving."
+      ]
+    ],
+    "citations": [
+      [
+        "APA 7",
+        "Donna recipes [@donna.recipes]. (2026, December 8). <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [Video]. TikTok. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+      ],
+      [
+        "MLA 9",
+        "Donna recipes [@donna.recipes]. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” <i>TikTok</i>, 8 Dec. 2026, www.tiktok.com/@donna.recipes/video/7716972148543245598. Accessed 16 Dec. 2026."
+      ],
+      [
+        "Chicago (bibliography)",
+        "Donna recipes (@donna.recipes). “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+      ],
+      [
+        "Chicago (footnote)",
+        "1. Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, December 8, 2026, https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+      ],
+      [
+        "Chicago (author-date)",
+        "Donna recipes (@donna.recipes). 2026. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+      ],
+      [
+        "Harvard",
+        "Donna recipes [@donna.recipes] (2026) <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [TikTok]. 8 December. Available at: https://www.tiktok.com/@donna.recipes/video/7716972148543245598 (Accessed: 16 December 2026)."
+      ],
+      [
+        "IEEE",
+        "[1] Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, Dec. 8, 2026. [Online Video]. Available: https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+      ],
+      [
+        "AMA 11",
+        "Donna recipes (@donna.recipes). 🌭🧀 Chili Cheese Dog Tater Tot Casserole. TikTok. December 8, 2026. Accessed December 16, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+      ]
+    ],
+    "card": {
+      "credit": "Donna recipes (@donna.recipes) · TikTok",
+      "header": "Oven at 375°F · greased 9×13 dish · serves 8",
+      "font": 11,
+      "ingredient_col": 232,
+      "ops": 5,
+      "rows": [
+        "1 lb lean ground beef",
+        "1 small onion, finely diced",
+        "2 garlic cloves, minced",
+        "1 can (15 oz) chili beans, undrained",
+        "1 can (15 oz) tomato sauce",
+        "1 Tbs chili powder · 1 tsp cumin",
+        "½ tsp smoked paprika · ½ tsp salt · ¼ tsp pepper",
+        "14–16 oz all-beef hot dogs, in ½\" coins",
+        "32 oz frozen tater tots",
+        "2 cups shredded sharp cheddar"
+      ],
+      "cells": [
+        [
+          1,
+          1,
+          3,
+          "brown; drain"
+        ],
+        [
+          2,
+          1,
+          7,
+          "simmer 5 min"
+        ],
+        [
+          3,
+          1,
+          8,
+          "spread dogs in dish; top with chili"
+        ],
+        [
+          4,
+          1,
+          10,
+          "tots in one layer, then cheese"
+        ],
+        [
+          5,
+          1,
+          10,
+          "bake 30 min; rest 5"
+        ]
+      ],
+      "blanks": [
+        [
+          1,
+          1,
+          4,
+          7
+        ],
+        [
+          1,
+          2,
+          8,
+          8
+        ],
+        [
+          1,
+          3,
+          9,
+          10
+        ]
+      ]
+    }
   }
 ]
