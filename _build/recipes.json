@@ -1,938 +1,1176 @@
 [
-  {
-    "slug": "tuscan-sausage-pasta",
-    "title": "Creamy Tuscan Italian Sausage Pasta",
-    "photo": "tuscan-sausage-pasta.jpg",
-    "photo_alt": "Creamy Tuscan Italian Sausage Pasta in the skillet",
-    "intro": "A one-pot orecchiette dinner in a creamy sun-dried tomato sauce with Italian sausage, spinach, basil and Parmesan. The pasta cooks right in the broth, so there is no separate pot to drain.",
-    "creator": "Cooking With Kayla",
-    "handle": "@kaylazelaznog",
-    "video_url": "https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455",
-    "posted": "December 9, 2026",
-    "tags": [
-      "Pasta",
-      "Italian sausage",
-      "Orecchiette",
-      "One pot",
-      "Skillet",
-      "30-minute meal",
-      "Weeknight dinner",
-      "Creamy",
-      "Sun-dried tomatoes",
-      "Spinach",
-      "Parmesan",
-      "Comfort food",
-      "Main dish",
-      "Italian-American"
+ {
+  "slug": "tuscan-sausage-pasta",
+  "title": "Creamy Tuscan Italian Sausage Pasta",
+  "photo": "tuscan-sausage-pasta.jpg",
+  "photo_alt": "Creamy Tuscan Italian Sausage Pasta in the skillet",
+  "intro": "A one-pot orecchiette dinner in a creamy sun-dried tomato sauce with Italian sausage, spinach, basil and Parmesan. The pasta cooks right in the broth, so there is no separate pot to drain.",
+  "creator": "Cooking With Kayla",
+  "handle": "@kaylazelaznog",
+  "video_url": "https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455",
+  "posted": "December 9, 2026",
+  "tags": [
+   "Pasta",
+   "Italian sausage",
+   "Orecchiette",
+   "One pot",
+   "Skillet",
+   "30-minute meal",
+   "Weeknight dinner",
+   "Creamy",
+   "Sun-dried tomatoes",
+   "Spinach",
+   "Parmesan",
+   "Comfort food",
+   "Main dish",
+   "Italian-American"
+  ],
+  "ingredients": [
+   "1 lb Italian sausage",
+   "12 oz orecchiette pasta",
+   "1–2 tbsp oil from the sun-dried tomato jar",
+   "1 shallot, diced",
+   "4 garlic cloves, minced",
+   "⅓ cup julienne-cut sun-dried tomatoes",
+   "2 tbsp tomato paste",
+   "½ tsp garlic powder",
+   "½ tsp garlic & herb seasoning",
+   "¼ tsp red pepper flakes (optional)",
+   "4 cups chicken broth",
+   "1 cup heavy cream, divided",
+   "¾ cup freshly grated Parmesan",
+   "2 cups fresh spinach",
+   "2 tbsp fresh basil, chopped",
+   "Salt and black pepper, to taste"
+  ],
+  "directions_note": "",
+  "directions": [
+   [
+    "Brown the sausage.",
+    "Heat the sun-dried tomato oil in a large skillet over medium-high heat. Cook the sausage until browned, breaking it up as it cooks. Remove and set aside; drain most of the fat, leaving a little for flavor."
+   ],
+   [
+    "Build the base.",
+    "In the same skillet, sauté the shallot until soft. Add the garlic and sun-dried tomatoes and cook 1 minute more."
+   ],
+   [
+    "Season.",
+    "Stir in the tomato paste, garlic powder, garlic & herb seasoning and red pepper flakes. Cook 1–2 minutes."
+   ],
+   [
+    "Add liquid and pasta.",
+    "Pour in the chicken broth and ½ cup of the cream. Add the uncooked orecchiette and stir."
+   ],
+   [
+    "Simmer.",
+    "Bring to a gentle boil, then lower to a simmer. Cook uncovered 12–15 minutes, stirring often, until the pasta is nearly tender."
+   ],
+   [
+    "Add spinach and sausage.",
+    "Stir in the spinach until wilted, then return the sausage to the pan."
+   ],
+   [
+    "Finish.",
+    "Turn the heat to low. Stir in the remaining ½ cup cream, the basil and the Parmesan until the cheese melts and the sauce is creamy. Season with salt and pepper."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "Cooking With Kayla [@kaylazelaznog]. (2026, December 9). <i>Creamy Tuscan Italian Sausage Pasta ✨</i> [Video]. TikTok. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
+   ],
+   [
+    "MLA 9",
+    "Cooking With Kayla [@kaylazelaznog]. “Creamy Tuscan Italian Sausage Pasta ✨.” <i>TikTok</i>, 9 Dec. 2026, www.tiktok.com/@kaylazelaznog/video/7717464440022535455. Accessed 13 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "Cooking With Kayla (@kaylazelaznog). “Creamy Tuscan Italian Sausage Pasta ✨.” TikTok, December 9, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. Cooking With Kayla (@kaylazelaznog), “Creamy Tuscan Italian Sausage Pasta ✨,” TikTok, December 9, 2026, https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
+   ],
+   [
+    "Chicago (author-date)",
+    "Cooking With Kayla (@kaylazelaznog). 2026. “Creamy Tuscan Italian Sausage Pasta ✨.” TikTok, December 9, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
+   ],
+   [
+    "Harvard",
+    "Cooking With Kayla [@kaylazelaznog] (2026) <i>Creamy Tuscan Italian Sausage Pasta ✨</i> [TikTok]. 9 December. Available at: https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455 (Accessed: 13 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] Cooking With Kayla (@kaylazelaznog), “Creamy Tuscan Italian Sausage Pasta ✨,” TikTok, Dec. 9, 2026. [Online Video]. Available: https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
+   ],
+   [
+    "AMA 11",
+    "Cooking With Kayla (@kaylazelaznog). Creamy Tuscan Italian Sausage Pasta ✨. TikTok. December 9, 2026. Accessed December 13, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
+   ]
+  ],
+  "card": {
+   "credit": "Cooking With Kayla (@kaylazelaznog) · TikTok",
+   "header": "Large skillet over medium-high heat",
+   "font": 10,
+   "ingredient_col": 218,
+   "ops": 6,
+   "rows": [
+    "1–2 Tbs oil from the sun-dried tomato jar",
+    "1 lb Italian sausage",
+    "1 shallot, diced",
+    "4 garlic cloves, minced",
+    "⅓ cup julienne-cut sun-dried tomatoes",
+    "2 Tbs tomato paste",
+    "½ tsp each garlic powder & garlic-herb seasoning",
+    "¼ tsp red pepper flakes (optional)",
+    "4 cups chicken broth",
+    "½ cup heavy cream",
+    "12 oz orecchiette, uncooked",
+    "2 cups fresh spinach",
+    "½ cup heavy cream",
+    "¾ cup freshly grated Parmesan",
+    "2 Tbs fresh basil, chopped"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     2,
+     "brown; set aside"
     ],
-    "ingredients": [
-      "1 lb Italian sausage",
-      "12 oz orecchiette pasta",
-      "1–2 tbsp oil from the sun-dried tomato jar",
-      "1 shallot, diced",
-      "4 garlic cloves, minced",
-      "⅓ cup julienne-cut sun-dried tomatoes",
-      "2 tbsp tomato paste",
-      "½ tsp garlic powder",
-      "½ tsp garlic & herb seasoning",
-      "¼ tsp red pepper flakes (optional)",
-      "4 cups chicken broth",
-      "1 cup heavy cream, divided",
-      "¾ cup freshly grated Parmesan",
-      "2 cups fresh spinach",
-      "2 tbsp fresh basil, chopped",
-      "Salt and black pepper, to taste"
+    [
+     2,
+     1,
+     2,
+     ""
     ],
-    "directions_note": "",
-    "directions": [
-      [
-        "Brown the sausage.",
-        "Heat the sun-dried tomato oil in a large skillet over medium-high heat. Cook the sausage until browned, breaking it up as it cooks. Remove and set aside; drain most of the fat, leaving a little for flavor."
-      ],
-      [
-        "Build the base.",
-        "In the same skillet, sauté the shallot until soft. Add the garlic and sun-dried tomatoes and cook 1 minute more."
-      ],
-      [
-        "Season.",
-        "Stir in the tomato paste, garlic powder, garlic & herb seasoning and red pepper flakes. Cook 1–2 minutes."
-      ],
-      [
-        "Add liquid and pasta.",
-        "Pour in the chicken broth and ½ cup of the cream. Add the uncooked orecchiette and stir."
-      ],
-      [
-        "Simmer.",
-        "Bring to a gentle boil, then lower to a simmer. Cook uncovered 12–15 minutes, stirring often, until the pasta is nearly tender."
-      ],
-      [
-        "Add spinach and sausage.",
-        "Stir in the spinach until wilted, then return the sausage to the pan."
-      ],
-      [
-        "Finish.",
-        "Turn the heat to low. Stir in the remaining ½ cup cream, the basil and the Parmesan until the cheese melts and the sauce is creamy. Season with salt and pepper."
-      ]
+    [
+     3,
+     1,
+     2,
+     ""
     ],
-    "citations": [
-      [
-        "APA 7",
-        "Cooking With Kayla [@kaylazelaznog]. (2026, December 9). <i>Creamy Tuscan Italian Sausage Pasta ✨</i> [Video]. TikTok. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
-      ],
-      [
-        "MLA 9",
-        "Cooking With Kayla [@kaylazelaznog]. “Creamy Tuscan Italian Sausage Pasta ✨.” <i>TikTok</i>, 9 Dec. 2026, www.tiktok.com/@kaylazelaznog/video/7717464440022535455. Accessed 13 Dec. 2026."
-      ],
-      [
-        "Chicago (bibliography)",
-        "Cooking With Kayla (@kaylazelaznog). “Creamy Tuscan Italian Sausage Pasta ✨.” TikTok, December 9, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
-      ],
-      [
-        "Chicago (footnote)",
-        "1. Cooking With Kayla (@kaylazelaznog), “Creamy Tuscan Italian Sausage Pasta ✨,” TikTok, December 9, 2026, https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
-      ],
-      [
-        "Chicago (author-date)",
-        "Cooking With Kayla (@kaylazelaznog). 2026. “Creamy Tuscan Italian Sausage Pasta ✨.” TikTok, December 9, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455."
-      ],
-      [
-        "Harvard",
-        "Cooking With Kayla [@kaylazelaznog] (2026) <i>Creamy Tuscan Italian Sausage Pasta ✨</i> [TikTok]. 9 December. Available at: https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455 (Accessed: 13 December 2026)."
-      ],
-      [
-        "IEEE",
-        "[1] Cooking With Kayla (@kaylazelaznog), “Creamy Tuscan Italian Sausage Pasta ✨,” TikTok, Dec. 9, 2026. [Online Video]. Available: https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
-      ],
-      [
-        "AMA 11",
-        "Cooking With Kayla (@kaylazelaznog). Creamy Tuscan Italian Sausage Pasta ✨. TikTok. December 9, 2026. Accessed December 13, 2026. https://www.tiktok.com/@kaylazelaznog/video/7717464440022535455"
-      ]
+    [
+     4,
+     1,
+     2,
+     ""
     ],
-    "card": {
-      "credit": "Cooking With Kayla (@kaylazelaznog) · TikTok",
-      "header": "Large skillet over medium-high heat",
-      "font": 10,
-      "ingredient_col": 218,
-      "ops": 6,
-      "rows": [
-        "1–2 Tbs oil from the sun-dried tomato jar",
-        "1 lb Italian sausage",
-        "1 shallot, diced",
-        "4 garlic cloves, minced",
-        "⅓ cup julienne-cut sun-dried tomatoes",
-        "2 Tbs tomato paste",
-        "½ tsp each garlic powder & garlic-herb seasoning",
-        "¼ tsp red pepper flakes (optional)",
-        "4 cups chicken broth",
-        "½ cup heavy cream",
-        "12 oz orecchiette, uncooked",
-        "2 cups fresh spinach",
-        "½ cup heavy cream",
-        "¾ cup freshly grated Parmesan",
-        "2 Tbs fresh basil, chopped"
-      ],
-      "cells": [
-        [
-          1,
-          1,
-          2,
-          "brown; set aside"
-        ],
-        [
-          2,
-          1,
-          2,
-          ""
-        ],
-        [
-          3,
-          1,
-          2,
-          ""
-        ],
-        [
-          4,
-          1,
-          2,
-          ""
-        ],
-        [
-          1,
-          3,
-          3,
-          "sauté"
-        ],
-        [
-          2,
-          3,
-          5,
-          "cook 1 min"
-        ],
-        [
-          3,
-          3,
-          8,
-          "cook 1–2 min"
-        ],
-        [
-          4,
-          3,
-          11,
-          "boil, then simmer 12–15 min, stir often"
-        ],
-        [
-          5,
-          1,
-          12,
-          "wilt; add back sausage"
-        ],
-        [
-          6,
-          1,
-          15,
-          "low heat; stir till creamy; salt & pepper"
-        ]
-      ],
-      "blanks": [
-        [
-          2,
-          4,
-          1,
-          2
-        ],
-        [
-          1,
-          1,
-          4,
-          5
-        ],
-        [
-          1,
-          2,
-          6,
-          8
-        ],
-        [
-          1,
-          3,
-          9,
-          11
-        ],
-        [
-          1,
-          4,
-          12,
-          12
-        ],
-        [
-          1,
-          5,
-          13,
-          15
-        ]
-      ]
-    },
-    "category": "Main dish",
-    "cuisine": "Italian-American"
+    [
+     1,
+     3,
+     3,
+     "sauté"
+    ],
+    [
+     2,
+     3,
+     5,
+     "cook 1 min"
+    ],
+    [
+     3,
+     3,
+     8,
+     "cook 1–2 min"
+    ],
+    [
+     4,
+     3,
+     11,
+     "boil, then simmer 12–15 min, stir often"
+    ],
+    [
+     5,
+     1,
+     12,
+     "wilt; add back sausage"
+    ],
+    [
+     6,
+     1,
+     15,
+     "low heat; stir till creamy; salt & pepper"
+    ]
+   ],
+   "blanks": [
+    [
+     2,
+     4,
+     1,
+     2
+    ],
+    [
+     1,
+     1,
+     4,
+     5
+    ],
+    [
+     1,
+     2,
+     6,
+     8
+    ],
+    [
+     1,
+     3,
+     9,
+     11
+    ],
+    [
+     1,
+     4,
+     12,
+     12
+    ],
+    [
+     1,
+     5,
+     13,
+     15
+    ]
+   ]
   },
-  {
-    "slug": "italian-sausage-soup",
-    "title": "Creamy Italian Sausage Soup",
-    "photo": "sausage-soup.jpg",
-    "photo_alt": "Creamy Italian Sausage Soup in a Dutch oven",
-    "intro": "A hearty one-pot soup of mild Italian sausage, tomatoes and ditalini pasta, finished with cream, Parmesan and garlic & herb Boursin.",
-    "creator": "caseysfoodgarden",
-    "handle": "@caseysfoodgarden",
-    "video_url": "https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453",
-    "posted": "December 11, 2026",
-    "tags": [
-      "Soup",
-      "Italian sausage",
-      "Ditalini",
-      "Pasta",
-      "One pot",
-      "Dutch oven",
-      "Creamy",
-      "Boursin",
-      "Parmesan",
-      "Tomatoes",
-      "Comfort food",
-      "Soup season",
-      "Weeknight dinner",
-      "Main dish",
-      "Italian-American"
+  "category": "Main dish",
+  "cuisine": "Italian-American"
+ },
+ {
+  "slug": "italian-sausage-soup",
+  "title": "Creamy Italian Sausage Soup",
+  "photo": "sausage-soup.jpg",
+  "photo_alt": "Creamy Italian Sausage Soup in a Dutch oven",
+  "intro": "A hearty one-pot soup of mild Italian sausage, tomatoes and ditalini pasta, finished with cream, Parmesan and garlic & herb Boursin.",
+  "creator": "caseysfoodgarden",
+  "handle": "@caseysfoodgarden",
+  "video_url": "https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453",
+  "posted": "December 11, 2026",
+  "tags": [
+   "Soup",
+   "Italian sausage",
+   "Ditalini",
+   "Pasta",
+   "One pot",
+   "Dutch oven",
+   "Creamy",
+   "Boursin",
+   "Parmesan",
+   "Tomatoes",
+   "Comfort food",
+   "Soup season",
+   "Weeknight dinner",
+   "Main dish",
+   "Italian-American"
+  ],
+  "ingredients": [
+   "2 lb mild Italian sausage",
+   "½ yellow onion, diced",
+   "4–5 garlic cloves, minced",
+   "2 cans petite diced tomatoes",
+   "8 cups chicken broth",
+   "16 oz ditalini pasta",
+   "½ cup heavy cream",
+   "½ cup grated Parmesan cheese",
+   "1 block garlic & herb Boursin cheese",
+   "Seasonings, to taste: Italian seasoning, red pepper flakes, garlic powder, onion powder, salt and pepper"
+  ],
+  "directions_note": "The video’s caption lists only ingredients. These steps are a standard one-pot method for them.",
+  "directions": [
+   [
+    "Brown the sausage.",
+    "In a large Dutch oven over medium-high heat, cook the sausage until browned, breaking it up as it cooks. Drain excess fat if you like."
+   ],
+   [
+    "Soften the aromatics.",
+    "Add the onion and cook until soft, about 5 minutes. Add the garlic and cook 1 minute."
+   ],
+   [
+    "Build the broth.",
+    "Add the tomatoes with their juices, the chicken broth and the seasonings. Bring to a boil."
+   ],
+   [
+    "Cook the pasta.",
+    "Stir in the ditalini. Simmer, stirring often, until tender, about the time on the package."
+   ],
+   [
+    "Make it creamy.",
+    "Lower the heat. Stir in the Boursin, cream and Parmesan until melted and smooth. Taste and adjust the seasoning."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "@caseysfoodgarden. (2026, December 11). <i>Creamy Italian Sausage Soup 🍲🤍</i> [Video]. TikTok. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
+   ],
+   [
+    "MLA 9",
+    "@caseysfoodgarden. “Creamy Italian Sausage Soup 🍲🤍.” <i>TikTok</i>, 11 Dec. 2026, www.tiktok.com/@caseysfoodgarden/video/7718201705585757453. Accessed 13 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "@caseysfoodgarden. “Creamy Italian Sausage Soup 🍲🤍.” TikTok, December 11, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. @caseysfoodgarden, “Creamy Italian Sausage Soup 🍲🤍,” TikTok, December 11, 2026, https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
+   ],
+   [
+    "Chicago (author-date)",
+    "@caseysfoodgarden. 2026. “Creamy Italian Sausage Soup 🍲🤍.” TikTok, December 11, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
+   ],
+   [
+    "Harvard",
+    "@caseysfoodgarden (2026) <i>Creamy Italian Sausage Soup 🍲🤍</i> [TikTok]. 11 December. Available at: https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453 (Accessed: 13 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] @caseysfoodgarden, “Creamy Italian Sausage Soup 🍲🤍,” TikTok, Dec. 11, 2026. [Online Video]. Available: https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
+   ],
+   [
+    "AMA 11",
+    "@caseysfoodgarden. Creamy Italian Sausage Soup 🍲🤍. TikTok. December 11, 2026. Accessed December 13, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
+   ]
+  ],
+  "card": {
+   "credit": "@caseysfoodgarden · TikTok",
+   "header": "Large Dutch oven over medium-high heat",
+   "font": 11,
+   "ingredient_col": 200,
+   "ops": 6,
+   "rows": [
+    "2 lb mild Italian sausage",
+    "½ yellow onion, diced",
+    "4–5 garlic cloves, minced",
+    "2 cans petite diced tomatoes",
+    "8 cups chicken broth",
+    "Italian seasoning, red pepper flakes",
+    "garlic & onion powder, salt & pepper",
+    "16 oz ditalini pasta",
+    "1 block garlic & herb Boursin",
+    "½ cup heavy cream",
+    "½ cup grated Parmesan"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     1,
+     "brown"
     ],
-    "ingredients": [
-      "2 lb mild Italian sausage",
-      "½ yellow onion, diced",
-      "4–5 garlic cloves, minced",
-      "2 cans petite diced tomatoes",
-      "8 cups chicken broth",
-      "16 oz ditalini pasta",
-      "½ cup heavy cream",
-      "½ cup grated Parmesan cheese",
-      "1 block garlic & herb Boursin cheese",
-      "Seasonings, to taste: Italian seasoning, red pepper flakes, garlic powder, onion powder, salt and pepper"
+    [
+     2,
+     1,
+     2,
+     "cook 5 min"
     ],
-    "directions_note": "The video’s caption lists only ingredients. These steps are a standard one-pot method for them.",
-    "directions": [
-      [
-        "Brown the sausage.",
-        "In a large Dutch oven over medium-high heat, cook the sausage until browned, breaking it up as it cooks. Drain excess fat if you like."
-      ],
-      [
-        "Soften the aromatics.",
-        "Add the onion and cook until soft, about 5 minutes. Add the garlic and cook 1 minute."
-      ],
-      [
-        "Build the broth.",
-        "Add the tomatoes with their juices, the chicken broth and the seasonings. Bring to a boil."
-      ],
-      [
-        "Cook the pasta.",
-        "Stir in the ditalini. Simmer, stirring often, until tender, about the time on the package."
-      ],
-      [
-        "Make it creamy.",
-        "Lower the heat. Stir in the Boursin, cream and Parmesan until melted and smooth. Taste and adjust the seasoning."
-      ]
+    [
+     3,
+     1,
+     3,
+     "cook 1 min"
     ],
-    "citations": [
-      [
-        "APA 7",
-        "@caseysfoodgarden. (2026, December 11). <i>Creamy Italian Sausage Soup 🍲🤍</i> [Video]. TikTok. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
-      ],
-      [
-        "MLA 9",
-        "@caseysfoodgarden. “Creamy Italian Sausage Soup 🍲🤍.” <i>TikTok</i>, 11 Dec. 2026, www.tiktok.com/@caseysfoodgarden/video/7718201705585757453. Accessed 13 Dec. 2026."
-      ],
-      [
-        "Chicago (bibliography)",
-        "@caseysfoodgarden. “Creamy Italian Sausage Soup 🍲🤍.” TikTok, December 11, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
-      ],
-      [
-        "Chicago (footnote)",
-        "1. @caseysfoodgarden, “Creamy Italian Sausage Soup 🍲🤍,” TikTok, December 11, 2026, https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
-      ],
-      [
-        "Chicago (author-date)",
-        "@caseysfoodgarden. 2026. “Creamy Italian Sausage Soup 🍲🤍.” TikTok, December 11, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453."
-      ],
-      [
-        "Harvard",
-        "@caseysfoodgarden (2026) <i>Creamy Italian Sausage Soup 🍲🤍</i> [TikTok]. 11 December. Available at: https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453 (Accessed: 13 December 2026)."
-      ],
-      [
-        "IEEE",
-        "[1] @caseysfoodgarden, “Creamy Italian Sausage Soup 🍲🤍,” TikTok, Dec. 11, 2026. [Online Video]. Available: https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
-      ],
-      [
-        "AMA 11",
-        "@caseysfoodgarden. Creamy Italian Sausage Soup 🍲🤍. TikTok. December 11, 2026. Accessed December 13, 2026. https://www.tiktok.com/@caseysfoodgarden/video/7718201705585757453"
-      ]
+    [
+     4,
+     1,
+     7,
+     "season to taste; boil"
     ],
-    "card": {
-      "credit": "@caseysfoodgarden · TikTok",
-      "header": "Large Dutch oven over medium-high heat",
-      "font": 11,
-      "ingredient_col": 200,
-      "ops": 6,
-      "rows": [
-        "2 lb mild Italian sausage",
-        "½ yellow onion, diced",
-        "4–5 garlic cloves, minced",
-        "2 cans petite diced tomatoes",
-        "8 cups chicken broth",
-        "Italian seasoning, red pepper flakes",
-        "garlic & onion powder, salt & pepper",
-        "16 oz ditalini pasta",
-        "1 block garlic & herb Boursin",
-        "½ cup heavy cream",
-        "½ cup grated Parmesan"
-      ],
-      "cells": [
-        [
-          1,
-          1,
-          1,
-          "brown"
-        ],
-        [
-          2,
-          1,
-          2,
-          "cook 5 min"
-        ],
-        [
-          3,
-          1,
-          3,
-          "cook 1 min"
-        ],
-        [
-          4,
-          1,
-          7,
-          "season to taste; boil"
-        ],
-        [
-          5,
-          1,
-          8,
-          "simmer till pasta is tender"
-        ],
-        [
-          6,
-          1,
-          11,
-          "low heat; stir till melted & creamy"
-        ]
-      ],
-      "blanks": [
-        [
-          1,
-          1,
-          2,
-          2
-        ],
-        [
-          1,
-          2,
-          3,
-          3
-        ],
-        [
-          1,
-          3,
-          4,
-          7
-        ],
-        [
-          1,
-          4,
-          8,
-          8
-        ],
-        [
-          1,
-          5,
-          9,
-          11
-        ]
-      ]
-    },
-    "category": "Soup",
-    "cuisine": "Italian-American"
+    [
+     5,
+     1,
+     8,
+     "simmer till pasta is tender"
+    ],
+    [
+     6,
+     1,
+     11,
+     "low heat; stir till melted & creamy"
+    ]
+   ],
+   "blanks": [
+    [
+     1,
+     1,
+     2,
+     2
+    ],
+    [
+     1,
+     2,
+     3,
+     3
+    ],
+    [
+     1,
+     3,
+     4,
+     7
+    ],
+    [
+     1,
+     4,
+     8,
+     8
+    ],
+    [
+     1,
+     5,
+     9,
+     11
+    ]
+   ]
   },
-  {
-    "slug": "sausage-gnocchi-soup",
-    "title": "Creamy Sausage Gnocchi Soup",
-    "photo": "sausage-gnocchi-soup.jpg",
-    "photo_alt": "A bowl of creamy sausage gnocchi soup with the pot behind it",
-    "intro": "A thick, creamy one-pot soup of sausage meat, pillowy gnocchi and spinach, with a little chilli kick and Parmesan to finish. Serves 5; add extra stock for a thinner soup.",
-    "creator": "The Girl Dinner Diaries",
-    "handle": "@thegirldinnerdiaries",
-    "video_url": "https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489",
-    "posted": "September 29, 2026",
-    "tags": [
-      "Soup",
-      "Gnocchi",
-      "Sausage",
-      "One pot",
-      "Creamy",
-      "Spinach",
-      "Parmesan",
-      "Spicy",
-      "Comfort food",
-      "Soup season",
-      "Weeknight dinner",
-      "Main dish",
-      "Serves 5",
-      "UK measurements"
+  "category": "Soup",
+  "cuisine": "Italian-American"
+ },
+ {
+  "slug": "sausage-gnocchi-soup",
+  "title": "Creamy Sausage Gnocchi Soup",
+  "photo": "sausage-gnocchi-soup.jpg",
+  "photo_alt": "A bowl of creamy sausage gnocchi soup with the pot behind it",
+  "intro": "A thick, creamy one-pot soup of sausage meat, pillowy gnocchi and spinach, with a little chilli kick and Parmesan to finish. Serves 5; add extra stock for a thinner soup.",
+  "creator": "The Girl Dinner Diaries",
+  "handle": "@thegirldinnerdiaries",
+  "video_url": "https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489",
+  "posted": "September 29, 2026",
+  "tags": [
+   "Soup",
+   "Gnocchi",
+   "Sausage",
+   "One pot",
+   "Creamy",
+   "Spinach",
+   "Parmesan",
+   "Spicy",
+   "Comfort food",
+   "Soup season",
+   "Weeknight dinner",
+   "Main dish",
+   "Serves 5",
+   "UK measurements"
+  ],
+  "category": "Soup",
+  "cuisine": "Italian-inspired",
+  "ingredients": [
+   "450–500 g sausage meat [about 1 lb], or sausages with the skins removed",
+   "1 onion, diced",
+   "1 tbsp minced garlic",
+   "1 tbsp tomato purée [tomato paste]",
+   "1 tbsp Italian seasoning",
+   "1 tsp oregano",
+   "1 tsp garlic powder",
+   "1 tsp onion powder",
+   "1 tsp chilli flakes [red pepper flakes]",
+   "Salt and pepper",
+   "500 g fresh gnocchi [about 1 lb]",
+   "550 ml chicken stock [about 2⅓ cups], plus more for a thinner soup",
+   "150 ml double cream [about ⅔ cup heavy cream]",
+   "Spinach (the creator used frozen)",
+   "Parmesan cheese, to finish"
+  ],
+  "directions_note": "The creator writes in UK measures; US equivalents are in brackets.",
+  "directions": [
+   [
+    "Soften the aromatics.",
+    "Cook the onion and garlic in a large pot until softened."
+   ],
+   [
+    "Cook the sausage.",
+    "Add the sausage meat, breaking it up, and cook through."
+   ],
+   [
+    "Toast the tomato purée.",
+    "Stir it in and let it darken in colour."
+   ],
+   [
+    "Season.",
+    "Add the Italian seasoning, oregano, garlic powder, onion powder, chilli flakes, salt and pepper, and let everything cook together."
+   ],
+   [
+    "Simmer the gnocchi.",
+    "Add the gnocchi, pour in the stock and simmer a few minutes until the gnocchi are soft."
+   ],
+   [
+    "Add the cream.",
+    "Stir through the double cream."
+   ],
+   [
+    "Finish.",
+    "Stir in the spinach and top with Parmesan before serving."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "The Girl Dinner Diaries [@thegirldinnerdiaries]. (2026, September 29). <i>If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨</i> [Video]. TikTok. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
+   ],
+   [
+    "MLA 9",
+    "The Girl Dinner Diaries [@thegirldinnerdiaries]. “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” <i>TikTok</i>, 29 Sept. 2026, www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489. Accessed 16 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "The Girl Dinner Diaries (@thegirldinnerdiaries). “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” TikTok, September 29, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. The Girl Dinner Diaries (@thegirldinnerdiaries), “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨,” TikTok, September 29, 2026, https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
+   ],
+   [
+    "Chicago (author-date)",
+    "The Girl Dinner Diaries (@thegirldinnerdiaries). 2026. “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” TikTok, September 29, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
+   ],
+   [
+    "Harvard",
+    "The Girl Dinner Diaries [@thegirldinnerdiaries] (2026) <i>If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨</i> [TikTok]. 29 September. Available at: https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489 (Accessed: 16 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] The Girl Dinner Diaries (@thegirldinnerdiaries), “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨,” TikTok, Sept. 29, 2026. [Online Video]. Available: https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
+   ],
+   [
+    "AMA 11",
+    "The Girl Dinner Diaries (@thegirldinnerdiaries). If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨. TikTok. September 29, 2026. Accessed December 16, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
+   ]
+  ],
+  "card": {
+   "credit": "The Girl Dinner Diaries (@thegirldinnerdiaries) · TikTok",
+   "header": "Large pot · serves 5",
+   "font": 11,
+   "ingredient_col": 196,
+   "ops": 6,
+   "rows": [
+    "1 onion, diced",
+    "1 Tbs minced garlic",
+    "450–500 g sausage meat (~1 lb)",
+    "1 Tbs tomato purée (paste)",
+    "1 Tbs Italian seasoning",
+    "1 tsp each oregano, garlic & onion powder",
+    "1 tsp chilli flakes; salt & pepper",
+    "500 g fresh gnocchi (~1 lb)",
+    "550 ml chicken stock (~2⅓ cups)",
+    "150 ml double cream (~⅔ cup)",
+    "spinach (frozen is fine)",
+    "Parmesan, to finish"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     2,
+     "cook till soft"
     ],
-    "category": "Soup",
-    "cuisine": "Italian-inspired",
-    "ingredients": [
-      "450–500 g sausage meat [about 1 lb], or sausages with the skins removed",
-      "1 onion, diced",
-      "1 tbsp minced garlic",
-      "1 tbsp tomato purée [tomato paste]",
-      "1 tbsp Italian seasoning",
-      "1 tsp oregano",
-      "1 tsp garlic powder",
-      "1 tsp onion powder",
-      "1 tsp chilli flakes [red pepper flakes]",
-      "Salt and pepper",
-      "500 g fresh gnocchi [about 1 lb]",
-      "550 ml chicken stock [about 2⅓ cups], plus more for a thinner soup",
-      "150 ml double cream [about ⅔ cup heavy cream]",
-      "Spinach (the creator used frozen)",
-      "Parmesan cheese, to finish"
+    [
+     2,
+     1,
+     3,
+     "cook through"
     ],
-    "directions_note": "The creator writes in UK measures; US equivalents are in brackets.",
-    "directions": [
-      [
-        "Soften the aromatics.",
-        "Cook the onion and garlic in a large pot until softened."
-      ],
-      [
-        "Cook the sausage.",
-        "Add the sausage meat, breaking it up, and cook through."
-      ],
-      [
-        "Toast the tomato purée.",
-        "Stir it in and let it darken in colour."
-      ],
-      [
-        "Season.",
-        "Add the Italian seasoning, oregano, garlic powder, onion powder, chilli flakes, salt and pepper, and let everything cook together."
-      ],
-      [
-        "Simmer the gnocchi.",
-        "Add the gnocchi, pour in the stock and simmer a few minutes until the gnocchi are soft."
-      ],
-      [
-        "Add the cream.",
-        "Stir through the double cream."
-      ],
-      [
-        "Finish.",
-        "Stir in the spinach and top with Parmesan before serving."
-      ]
+    [
+     3,
+     1,
+     4,
+     "cook till darker"
     ],
-    "citations": [
-      [
-        "APA 7",
-        "The Girl Dinner Diaries [@thegirldinnerdiaries]. (2026, September 29). <i>If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨</i> [Video]. TikTok. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
-      ],
-      [
-        "MLA 9",
-        "The Girl Dinner Diaries [@thegirldinnerdiaries]. “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” <i>TikTok</i>, 29 Sept. 2026, www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489. Accessed 16 Dec. 2026."
-      ],
-      [
-        "Chicago (bibliography)",
-        "The Girl Dinner Diaries (@thegirldinnerdiaries). “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” TikTok, September 29, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
-      ],
-      [
-        "Chicago (footnote)",
-        "1. The Girl Dinner Diaries (@thegirldinnerdiaries), “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨,” TikTok, September 29, 2026, https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
-      ],
-      [
-        "Chicago (author-date)",
-        "The Girl Dinner Diaries (@thegirldinnerdiaries). 2026. “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨.” TikTok, September 29, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489."
-      ],
-      [
-        "Harvard",
-        "The Girl Dinner Diaries [@thegirldinnerdiaries] (2026) <i>If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨</i> [TikTok]. 29 September. Available at: https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489 (Accessed: 16 December 2026)."
-      ],
-      [
-        "IEEE",
-        "[1] The Girl Dinner Diaries (@thegirldinnerdiaries), “If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨,” TikTok, Sept. 29, 2026. [Online Video]. Available: https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
-      ],
-      [
-        "AMA 11",
-        "The Girl Dinner Diaries (@thegirldinnerdiaries). If you want a comforting bowl of goodness then make my CREAMY SAUSAGE GNOCCHI SOUP (with little chilli kick!)✨. TikTok. September 29, 2026. Accessed December 16, 2026. https://www.tiktok.com/@thegirldinnerdiaries/video/7691008474901171489"
-      ]
+    [
+     4,
+     1,
+     7,
+     "cook together"
     ],
-    "card": {
-      "credit": "The Girl Dinner Diaries (@thegirldinnerdiaries) · TikTok",
-      "header": "Large pot · serves 5",
-      "font": 11,
-      "ingredient_col": 196,
-      "ops": 6,
-      "rows": [
-        "1 onion, diced",
-        "1 Tbs minced garlic",
-        "450–500 g sausage meat (~1 lb)",
-        "1 Tbs tomato purée (paste)",
-        "1 Tbs Italian seasoning",
-        "1 tsp each oregano, garlic & onion powder",
-        "1 tsp chilli flakes; salt & pepper",
-        "500 g fresh gnocchi (~1 lb)",
-        "550 ml chicken stock (~2⅓ cups)",
-        "150 ml double cream (~⅔ cup)",
-        "spinach (frozen is fine)",
-        "Parmesan, to finish"
-      ],
-      "cells": [
-        [
-          1,
-          1,
-          2,
-          "cook till soft"
-        ],
-        [
-          2,
-          1,
-          3,
-          "cook through"
-        ],
-        [
-          3,
-          1,
-          4,
-          "cook till darker"
-        ],
-        [
-          4,
-          1,
-          7,
-          "cook together"
-        ],
-        [
-          5,
-          1,
-          9,
-          "simmer till gnocchi are soft"
-        ],
-        [
-          6,
-          1,
-          12,
-          "stir in cream & spinach; top with cheese"
-        ]
-      ],
-      "blanks": [
-        [
-          1,
-          1,
-          3,
-          3
-        ],
-        [
-          1,
-          2,
-          4,
-          4
-        ],
-        [
-          1,
-          3,
-          5,
-          7
-        ],
-        [
-          1,
-          4,
-          8,
-          9
-        ],
-        [
-          1,
-          5,
-          10,
-          12
-        ]
-      ]
-    }
-  },
-  {
-    "slug": "shipwreck-casserole",
-    "title": "Shipwreck Casserole",
-    "photo": null,
-    "photo_alt": "",
-    "intro": "A Depression-era one-dish dinner: sliced onion, potatoes, raw ground beef and uncooked rice layered with crushed tomatoes and baked until it all melts together. Feeds 6 for about $6–7, per the creator.",
-    "creator": "SimmerDown",
-    "handle": "@simmerdown88",
-    "video_url": "https://www.tiktok.com/@simmerdown88/video/7717180112185183502",
-    "posted": "December 9, 2026",
-    "tags": [
-      "Casserole",
-      "Ground beef",
-      "Potatoes",
-      "Rice",
-      "Tomatoes",
-      "Budget",
-      "Depression-era",
-      "Vintage recipe",
-      "One dish",
-      "Oven-baked",
-      "Pantry staples",
-      "Comfort food",
-      "Main dish",
-      "Serves 6"
+    [
+     5,
+     1,
+     9,
+     "simmer till gnocchi are soft"
     ],
-    "category": "Casserole",
-    "cuisine": "American",
-    "ingredients": [
-      "1 large onion, sliced into rings",
-      "3 medium potatoes, peeled and sliced thin",
-      "1 lb ground beef (raw)",
-      "½ cup uncooked long-grain rice",
-      "1 can (28 oz) crushed tomatoes, undrained",
-      "Salt, pepper and garlic powder"
+    [
+     6,
+     1,
+     12,
+     "stir in cream & spinach; top with cheese"
+    ]
+   ],
+   "blanks": [
+    [
+     1,
+     1,
+     3,
+     3
     ],
-    "directions_note": "",
-    "directions": [
-      [
-        "Heat the oven",
-        "to 350°F."
-      ],
-      [
-        "Layer.",
-        "Spread the onion rings in a baking dish, then the potatoes. Crumble the raw beef over the top and sprinkle on the rice."
-      ],
-      [
-        "Add tomatoes and season.",
-        "Pour the crushed tomatoes and all their juice over everything, then season with salt, pepper and garlic powder."
-      ],
-      [
-        "Bake.",
-        "Cover tightly with foil and bake 1½ hours, until the potatoes and rice are tender."
-      ]
+    [
+     1,
+     2,
+     4,
+     4
     ],
-    "citations": [
-      [
-        "APA 7",
-        "SimmerDown [@simmerdown88]. (2026, December 9). <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [Video]. TikTok. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
-      ],
-      [
-        "MLA 9",
-        "SimmerDown [@simmerdown88]. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” <i>TikTok</i>, 9 Dec. 2026, www.tiktok.com/@simmerdown88/video/7717180112185183502. Accessed 16 Dec. 2026."
-      ],
-      [
-        "Chicago (bibliography)",
-        "SimmerDown (@simmerdown88). “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
-      ],
-      [
-        "Chicago (footnote)",
-        "1. SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, December 9, 2026, https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
-      ],
-      [
-        "Chicago (author-date)",
-        "SimmerDown (@simmerdown88). 2026. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
-      ],
-      [
-        "Harvard",
-        "SimmerDown [@simmerdown88] (2026) <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [TikTok]. 9 December. Available at: https://www.tiktok.com/@simmerdown88/video/7717180112185183502 (Accessed: 16 December 2026)."
-      ],
-      [
-        "IEEE",
-        "[1] SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, Dec. 9, 2026. [Online Video]. Available: https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
-      ],
-      [
-        "AMA 11",
-        "SimmerDown (@simmerdown88). shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish. TikTok. December 9, 2026. Accessed December 16, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
-      ]
+    [
+     1,
+     3,
+     5,
+     7
     ],
-    "card": {
-      "credit": "SimmerDown (@simmerdown88) · TikTok",
-      "header": "Baking dish · oven at 350°F · serves 6",
-      "font": 12,
-      "ingredient_col": 236,
-      "ops": 3,
-      "rows": [
-        "1 large onion, sliced into rings",
-        "3 medium potatoes, peeled & sliced thin",
-        "1 lb ground beef (raw)",
-        "½ cup uncooked long-grain rice",
-        "1 can (28 oz) crushed tomatoes + juice",
-        "salt, pepper, garlic powder"
-      ],
-      "cells": [
-        [
-          1,
-          1,
-          4,
-          "layer in dish, in order"
-        ],
-        [
-          2,
-          1,
-          6,
-          "pour over; season"
-        ],
-        [
-          3,
-          1,
-          6,
-          "cover tight with foil; bake 1½ hr"
-        ]
-      ],
-      "blanks": [
-        [
-          1,
-          1,
-          5,
-          6
-        ]
-      ]
-    }
-  },
-  {
-    "slug": "chili-cheese-dog-tater-tot-casserole",
-    "title": "Chili Cheese Dog Tater Tot Casserole",
-    "photo": "chili-cheese-dog-tater-tot-casserole.jpg",
-    "photo_alt": "Chili cheese dog tater tot casserole being served from the baking dish",
-    "intro": "Sliced hot dogs and a quick beef chili baked under a layer of crispy tater tots and sharp cheddar, all in one 9×13 dish. Prep 15 minutes, bake 30, serves 8.",
-    "creator": "Donna recipes",
-    "handle": "@donna.recipes",
-    "video_url": "https://www.tiktok.com/@donna.recipes/video/7716972148543245598",
-    "posted": "December 8, 2026",
-    "tags": [
-      "Casserole",
-      "Hot dogs",
-      "Ground beef",
-      "Chili",
-      "Tater tots",
-      "Cheddar",
-      "Cheesy",
-      "Oven-baked",
-      "One dish",
-      "45 minutes",
-      "Comfort food",
-      "Weeknight dinner",
-      "Main dish",
-      "Serves 8"
+    [
+     1,
+     4,
+     8,
+     9
     ],
-    "category": "Casserole",
-    "cuisine": "American",
-    "ingredients": [
-      "1 package (14–16 oz) all-beef hot dogs, sliced into ½-inch coins",
-      "1 lb lean ground beef",
-      "1 small yellow onion, finely diced",
-      "2 garlic cloves, minced",
-      "1 can (15 oz) chili beans in mild or medium chili sauce, undrained",
-      "1 can (15 oz) tomato sauce",
-      "1 tbsp chili powder",
-      "1 tsp ground cumin",
-      "½ tsp smoked paprika",
-      "½ tsp salt",
-      "¼ tsp black pepper",
-      "1 bag (32 oz) frozen tater tots",
-      "2 cups shredded sharp cheddar cheese"
-    ],
-    "directions_note": "",
-    "directions": [
-      [
-        "Heat the oven",
-        "to 375°F. Lightly grease a 9×13-inch baking dish."
-      ],
-      [
-        "Brown the beef.",
-        "Cook the ground beef with the onion and garlic in a large skillet over medium-high heat, breaking it up. Drain excess fat."
-      ],
-      [
-        "Make the chili.",
-        "Stir in the chili beans, tomato sauce, chili powder, cumin, smoked paprika, salt and pepper. Simmer 5 minutes."
-      ],
-      [
-        "Layer.",
-        "Spread the sliced hot dogs in the baking dish and spoon the chili evenly over them."
-      ],
-      [
-        "Top.",
-        "Arrange the frozen tater tots in a single layer over the chili and sprinkle with the cheddar."
-      ],
-      [
-        "Bake",
-        "30 minutes, until bubbly and the tots are golden and crisp. Rest 5 minutes before serving."
-      ]
-    ],
-    "citations": [
-      [
-        "APA 7",
-        "Donna recipes [@donna.recipes]. (2026, December 8). <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [Video]. TikTok. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
-      ],
-      [
-        "MLA 9",
-        "Donna recipes [@donna.recipes]. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” <i>TikTok</i>, 8 Dec. 2026, www.tiktok.com/@donna.recipes/video/7716972148543245598. Accessed 16 Dec. 2026."
-      ],
-      [
-        "Chicago (bibliography)",
-        "Donna recipes (@donna.recipes). “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
-      ],
-      [
-        "Chicago (footnote)",
-        "1. Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, December 8, 2026, https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
-      ],
-      [
-        "Chicago (author-date)",
-        "Donna recipes (@donna.recipes). 2026. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
-      ],
-      [
-        "Harvard",
-        "Donna recipes [@donna.recipes] (2026) <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [TikTok]. 8 December. Available at: https://www.tiktok.com/@donna.recipes/video/7716972148543245598 (Accessed: 16 December 2026)."
-      ],
-      [
-        "IEEE",
-        "[1] Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, Dec. 8, 2026. [Online Video]. Available: https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
-      ],
-      [
-        "AMA 11",
-        "Donna recipes (@donna.recipes). 🌭🧀 Chili Cheese Dog Tater Tot Casserole. TikTok. December 8, 2026. Accessed December 16, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
-      ]
-    ],
-    "card": {
-      "credit": "Donna recipes (@donna.recipes) · TikTok",
-      "header": "Oven at 375°F · greased 9×13 dish · serves 8",
-      "font": 11,
-      "ingredient_col": 232,
-      "ops": 5,
-      "rows": [
-        "1 lb lean ground beef",
-        "1 small onion, finely diced",
-        "2 garlic cloves, minced",
-        "1 can (15 oz) chili beans, undrained",
-        "1 can (15 oz) tomato sauce",
-        "1 Tbs chili powder · 1 tsp cumin",
-        "½ tsp smoked paprika · ½ tsp salt · ¼ tsp pepper",
-        "14–16 oz all-beef hot dogs, in ½\" coins",
-        "32 oz frozen tater tots",
-        "2 cups shredded sharp cheddar"
-      ],
-      "cells": [
-        [
-          1,
-          1,
-          3,
-          "brown; drain"
-        ],
-        [
-          2,
-          1,
-          7,
-          "simmer 5 min"
-        ],
-        [
-          3,
-          1,
-          8,
-          "spread dogs in dish; top with chili"
-        ],
-        [
-          4,
-          1,
-          10,
-          "tots in one layer, then cheese"
-        ],
-        [
-          5,
-          1,
-          10,
-          "bake 30 min; rest 5"
-        ]
-      ],
-      "blanks": [
-        [
-          1,
-          1,
-          4,
-          7
-        ],
-        [
-          1,
-          2,
-          8,
-          8
-        ],
-        [
-          1,
-          3,
-          9,
-          10
-        ]
-      ]
-    }
+    [
+     1,
+     5,
+     10,
+     12
+    ]
+   ]
   }
+ },
+ {
+  "slug": "shipwreck-casserole",
+  "title": "Shipwreck Casserole",
+  "photo": null,
+  "photo_alt": "",
+  "intro": "A Depression-era one-dish dinner: sliced onion, potatoes, raw ground beef and uncooked rice layered with crushed tomatoes and baked until it all melts together. Feeds 6 for about $6–7, per the creator.",
+  "creator": "SimmerDown",
+  "handle": "@simmerdown88",
+  "video_url": "https://www.tiktok.com/@simmerdown88/video/7717180112185183502",
+  "posted": "December 9, 2026",
+  "tags": [
+   "Casserole",
+   "Ground beef",
+   "Potatoes",
+   "Rice",
+   "Tomatoes",
+   "Budget",
+   "Depression-era",
+   "Vintage recipe",
+   "One dish",
+   "Oven-baked",
+   "Pantry staples",
+   "Comfort food",
+   "Main dish",
+   "Serves 6"
+  ],
+  "category": "Casserole",
+  "cuisine": "American",
+  "ingredients": [
+   "1 large onion, sliced into rings",
+   "3 medium potatoes, peeled and sliced thin",
+   "1 lb ground beef (raw)",
+   "½ cup uncooked long-grain rice",
+   "1 can (28 oz) crushed tomatoes, undrained",
+   "Salt, pepper and garlic powder"
+  ],
+  "directions_note": "",
+  "directions": [
+   [
+    "Heat the oven",
+    "to 350°F."
+   ],
+   [
+    "Layer.",
+    "Spread the onion rings in a baking dish, then the potatoes. Crumble the raw beef over the top and sprinkle on the rice."
+   ],
+   [
+    "Add tomatoes and season.",
+    "Pour the crushed tomatoes and all their juice over everything, then season with salt, pepper and garlic powder."
+   ],
+   [
+    "Bake.",
+    "Cover tightly with foil and bake 1½ hours, until the potatoes and rice are tender."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "SimmerDown [@simmerdown88]. (2026, December 9). <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [Video]. TikTok. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+   ],
+   [
+    "MLA 9",
+    "SimmerDown [@simmerdown88]. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” <i>TikTok</i>, 9 Dec. 2026, www.tiktok.com/@simmerdown88/video/7717180112185183502. Accessed 16 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "SimmerDown (@simmerdown88). “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, December 9, 2026, https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+   ],
+   [
+    "Chicago (author-date)",
+    "SimmerDown (@simmerdown88). 2026. “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.” TikTok, December 9, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502."
+   ],
+   [
+    "Harvard",
+    "SimmerDown [@simmerdown88] (2026) <i>shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish.</i> [TikTok]. 9 December. Available at: https://www.tiktok.com/@simmerdown88/video/7717180112185183502 (Accessed: 16 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] SimmerDown (@simmerdown88), “shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish,” TikTok, Dec. 9, 2026. [Online Video]. Available: https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+   ],
+   [
+    "AMA 11",
+    "SimmerDown (@simmerdown88). shipwreck casserole recipe — everything left in the cupboard, wrecked into one dish. TikTok. December 9, 2026. Accessed December 16, 2026. https://www.tiktok.com/@simmerdown88/video/7717180112185183502"
+   ]
+  ],
+  "card": {
+   "credit": "SimmerDown (@simmerdown88) · TikTok",
+   "header": "Baking dish · oven at 350°F · serves 6",
+   "font": 12,
+   "ingredient_col": 236,
+   "ops": 3,
+   "rows": [
+    "1 large onion, sliced into rings",
+    "3 medium potatoes, peeled & sliced thin",
+    "1 lb ground beef (raw)",
+    "½ cup uncooked long-grain rice",
+    "1 can (28 oz) crushed tomatoes + juice",
+    "salt, pepper, garlic powder"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     4,
+     "layer in dish, in order"
+    ],
+    [
+     2,
+     1,
+     6,
+     "pour over; season"
+    ],
+    [
+     3,
+     1,
+     6,
+     "cover tight with foil; bake 1½ hr"
+    ]
+   ],
+   "blanks": [
+    [
+     1,
+     1,
+     5,
+     6
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "chili-cheese-dog-tater-tot-casserole",
+  "title": "Chili Cheese Dog Tater Tot Casserole",
+  "photo": "chili-cheese-dog-tater-tot-casserole.jpg",
+  "photo_alt": "Chili cheese dog tater tot casserole being served from the baking dish",
+  "intro": "Sliced hot dogs and a quick beef chili baked under a layer of crispy tater tots and sharp cheddar, all in one 9×13 dish. Prep 15 minutes, bake 30, serves 8.",
+  "creator": "Donna recipes",
+  "handle": "@donna.recipes",
+  "video_url": "https://www.tiktok.com/@donna.recipes/video/7716972148543245598",
+  "posted": "December 8, 2026",
+  "tags": [
+   "Casserole",
+   "Hot dogs",
+   "Ground beef",
+   "Chili",
+   "Tater tots",
+   "Cheddar",
+   "Cheesy",
+   "Oven-baked",
+   "One dish",
+   "45 minutes",
+   "Comfort food",
+   "Weeknight dinner",
+   "Main dish",
+   "Serves 8"
+  ],
+  "category": "Casserole",
+  "cuisine": "American",
+  "ingredients": [
+   "1 package (14–16 oz) all-beef hot dogs, sliced into ½-inch coins",
+   "1 lb lean ground beef",
+   "1 small yellow onion, finely diced",
+   "2 garlic cloves, minced",
+   "1 can (15 oz) chili beans in mild or medium chili sauce, undrained",
+   "1 can (15 oz) tomato sauce",
+   "1 tbsp chili powder",
+   "1 tsp ground cumin",
+   "½ tsp smoked paprika",
+   "½ tsp salt",
+   "¼ tsp black pepper",
+   "1 bag (32 oz) frozen tater tots",
+   "2 cups shredded sharp cheddar cheese"
+  ],
+  "directions_note": "",
+  "directions": [
+   [
+    "Heat the oven",
+    "to 375°F. Lightly grease a 9×13-inch baking dish."
+   ],
+   [
+    "Brown the beef.",
+    "Cook the ground beef with the onion and garlic in a large skillet over medium-high heat, breaking it up. Drain excess fat."
+   ],
+   [
+    "Make the chili.",
+    "Stir in the chili beans, tomato sauce, chili powder, cumin, smoked paprika, salt and pepper. Simmer 5 minutes."
+   ],
+   [
+    "Layer.",
+    "Spread the sliced hot dogs in the baking dish and spoon the chili evenly over them."
+   ],
+   [
+    "Top.",
+    "Arrange the frozen tater tots in a single layer over the chili and sprinkle with the cheddar."
+   ],
+   [
+    "Bake",
+    "30 minutes, until bubbly and the tots are golden and crisp. Rest 5 minutes before serving."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "Donna recipes [@donna.recipes]. (2026, December 8). <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [Video]. TikTok. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+   ],
+   [
+    "MLA 9",
+    "Donna recipes [@donna.recipes]. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” <i>TikTok</i>, 8 Dec. 2026, www.tiktok.com/@donna.recipes/video/7716972148543245598. Accessed 16 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "Donna recipes (@donna.recipes). “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, December 8, 2026, https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+   ],
+   [
+    "Chicago (author-date)",
+    "Donna recipes (@donna.recipes). 2026. “🌭🧀 Chili Cheese Dog Tater Tot Casserole.” TikTok, December 8, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598."
+   ],
+   [
+    "Harvard",
+    "Donna recipes [@donna.recipes] (2026) <i>🌭🧀 Chili Cheese Dog Tater Tot Casserole</i> [TikTok]. 8 December. Available at: https://www.tiktok.com/@donna.recipes/video/7716972148543245598 (Accessed: 16 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] Donna recipes (@donna.recipes), “🌭🧀 Chili Cheese Dog Tater Tot Casserole,” TikTok, Dec. 8, 2026. [Online Video]. Available: https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+   ],
+   [
+    "AMA 11",
+    "Donna recipes (@donna.recipes). 🌭🧀 Chili Cheese Dog Tater Tot Casserole. TikTok. December 8, 2026. Accessed December 16, 2026. https://www.tiktok.com/@donna.recipes/video/7716972148543245598"
+   ]
+  ],
+  "card": {
+   "credit": "Donna recipes (@donna.recipes) · TikTok",
+   "header": "Oven at 375°F · greased 9×13 dish · serves 8",
+   "font": 11,
+   "ingredient_col": 232,
+   "ops": 5,
+   "rows": [
+    "1 lb lean ground beef",
+    "1 small onion, finely diced",
+    "2 garlic cloves, minced",
+    "1 can (15 oz) chili beans, undrained",
+    "1 can (15 oz) tomato sauce",
+    "1 Tbs chili powder · 1 tsp cumin",
+    "½ tsp smoked paprika · ½ tsp salt · ¼ tsp pepper",
+    "14–16 oz all-beef hot dogs, in ½\" coins",
+    "32 oz frozen tater tots",
+    "2 cups shredded sharp cheddar"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     3,
+     "brown; drain"
+    ],
+    [
+     2,
+     1,
+     7,
+     "simmer 5 min"
+    ],
+    [
+     3,
+     1,
+     8,
+     "spread dogs in dish; top with chili"
+    ],
+    [
+     4,
+     1,
+     10,
+     "tots in one layer, then cheese"
+    ],
+    [
+     5,
+     1,
+     10,
+     "bake 30 min; rest 5"
+    ]
+   ],
+   "blanks": [
+    [
+     1,
+     1,
+     4,
+     7
+    ],
+    [
+     1,
+     2,
+     8,
+     8
+    ],
+    [
+     1,
+     3,
+     9,
+     10
+    ]
+   ]
+  }
+ },
+ {
+  "slug": "creamy-sausage-pasta",
+  "title": "One-Pan 30-Minute Creamy Sausage Pasta",
+  "photo": null,
+  "photo_alt": "One-Pan 30-Minute Creamy Sausage Pasta",
+  "intro": "Italian sausage, onion and red bell pepper in a creamy, cheesy sauce with ditalini, topped with melted mozzarella. Ready in about 30 minutes; use hot sausage for a kick, or mild or sweet.",
+  "creator": "Nicki Mejia",
+  "handle": "@tastewithnicki",
+  "video_url": "https://www.tiktok.com/@tastewithnicki/video/7720431796122340639",
+  "posted": "December 17, 2026",
+  "tags": [
+   "Pasta",
+   "Italian sausage",
+   "Ditalini",
+   "One pan",
+   "Skillet",
+   "Creamy",
+   "Cheesy",
+   "Spicy",
+   "Parmesan",
+   "Mozzarella",
+   "Red bell pepper",
+   "Heavy cream",
+   "30-minute meal",
+   "Quick",
+   "Weeknight dinner",
+   "Family friendly",
+   "Comfort food",
+   "Main dish",
+   "Italian-American"
+  ],
+  "category": "Main dish",
+  "cuisine": "Italian-American",
+  "ingredients": [
+   "1 lb Italian sausage (hot, mild, or sweet)",
+   "½ lb ditalini pasta",
+   "1 small onion, finely diced",
+   "1 red bell pepper, finely diced",
+   "1 tbsp minced garlic",
+   "1 tsp Italian seasoning",
+   "1 tsp garlic powder",
+   "1 tsp paprika",
+   "½ tsp onion powder",
+   "½ tsp salt, plus more to taste",
+   "¼ tsp black pepper",
+   "1½ cups heavy cream",
+   "1 cup chicken broth",
+   "½ cup grated Parmesan",
+   "½–1 cup reserved pasta water, as needed",
+   "½ cup shredded mozzarella, for topping",
+   "Fresh parsley (optional)"
+  ],
+  "directions_note": "Serve with a simple salad and crispy bread.",
+  "directions": [
+   [
+    "Brown the sausage.",
+    "In a large skillet over medium-high heat, brown the sausage, breaking it apart. When cooked through, remove and set aside."
+   ],
+   [
+    "Soften the vegetables.",
+    "In the same pan over medium heat, cook the onion and red pepper 2–3 minutes until softened."
+   ],
+   [
+    "Bloom the seasonings.",
+    "Add the garlic, Italian seasoning, garlic powder, paprika, onion powder, salt and pepper; stir about 30 seconds."
+   ],
+   [
+    "Build the sauce.",
+    "Stir in the cream and broth, bring to a gentle simmer, and cook until bubbly and starting to thicken, 8–10 minutes."
+   ],
+   [
+    "Cook the pasta.",
+    "Meanwhile, cook the ditalini per the package (about 10 minutes). Reserve 1 cup pasta water before draining."
+   ],
+   [
+    "Combine.",
+    "Return the sausage to the sauce, then add the drained pasta and Parmesan; stir until creamy."
+   ],
+   [
+    "Adjust.",
+    "Loosen with reserved pasta water, a little at a time, until silky."
+   ],
+   [
+    "Finish.",
+    "Top with mozzarella and parsley, let the cheese melt, and serve."
+   ]
+  ],
+  "citations": [
+   [
+    "APA 7",
+    "Nicki Mejia [@tastewithnicki]. (2026, December 17). <i>ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝</i> [Video]. TikTok. https://www.tiktok.com/@tastewithnicki/video/7720431796122340639"
+   ],
+   [
+    "MLA 9",
+    "Nicki Mejia [@tastewithnicki]. “ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝.” <i>TikTok</i>, 17 Dec. 2026, www.tiktok.com/@tastewithnicki/video/7720431796122340639. Accessed 18 Dec. 2026."
+   ],
+   [
+    "Chicago (bibliography)",
+    "Nicki Mejia (@tastewithnicki). “ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝.” TikTok, December 17, 2026. https://www.tiktok.com/@tastewithnicki/video/7720431796122340639."
+   ],
+   [
+    "Chicago (footnote)",
+    "1. Nicki Mejia (@tastewithnicki), “ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝,” TikTok, December 17, 2026, https://www.tiktok.com/@tastewithnicki/video/7720431796122340639."
+   ],
+   [
+    "Chicago (author-date)",
+    "Nicki Mejia (@tastewithnicki). 2026. “ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝.” TikTok, December 17, 2026. https://www.tiktok.com/@tastewithnicki/video/7720431796122340639."
+   ],
+   [
+    "Harvard",
+    "Nicki Mejia [@tastewithnicki] (2026) <i>ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝</i> [TikTok]. 17 December. Available at: https://www.tiktok.com/@tastewithnicki/video/7720431796122340639 (Accessed: 18 December 2026)."
+   ],
+   [
+    "IEEE",
+    "[1] Nicki Mejia (@tastewithnicki), “ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝,” TikTok, Dec. 17, 2026. [Online Video]. Available: https://www.tiktok.com/@tastewithnicki/video/7720431796122340639"
+   ],
+   [
+    "AMA 11",
+    "Nicki Mejia (@tastewithnicki). ONE PAN 30-MINUTE CREAMY SAUSAGE PASTA 🍝. TikTok. December 17, 2026. Accessed December 18, 2026. https://www.tiktok.com/@tastewithnicki/video/7720431796122340639"
+   ]
+  ],
+  "card": {
+   "credit": "Nicki Mejia (@tastewithnicki) · TikTok",
+   "header": "Large skillet · about 30 minutes",
+   "font": 10,
+   "ingredient_col": 214,
+   "ops": 6,
+   "rows": [
+    "1 lb Italian sausage (hot, mild or sweet)",
+    "1 small onion, finely diced",
+    "1 red bell pepper, finely diced",
+    "1 Tbs minced garlic",
+    "1 tsp each Italian seasoning, garlic powder, paprika",
+    "½ tsp each onion powder & salt · ¼ tsp pepper",
+    "1½ cups heavy cream",
+    "1 cup chicken broth",
+    "½ lb ditalini pasta",
+    "½ cup grated Parmesan",
+    "½–1 cup reserved pasta water",
+    "½ cup shredded mozzarella",
+    "fresh parsley (optional)"
+   ],
+   "cells": [
+    [
+     1,
+     1,
+     1,
+     "brown"
+    ],
+    [
+     1,
+     2,
+     3,
+     "cook 2–3 min"
+    ],
+    [
+     2,
+     2,
+     6,
+     "stir 30 sec"
+    ],
+    [
+     3,
+     2,
+     8,
+     "simmer 8–10 min till thick"
+    ],
+    [
+     3,
+     9,
+     9,
+     "boil"
+    ],
+    [
+     4,
+     1,
+     10,
+     "stir till creamy"
+    ],
+    [
+     5,
+     1,
+     11,
+     "loosen as needed"
+    ],
+    [
+     6,
+     1,
+     13,
+     "top; let melt; serve"
+    ]
+   ],
+   "blanks": [
+    [
+     2,
+     3,
+     1,
+     1
+    ],
+    [
+     1,
+     1,
+     4,
+     6
+    ],
+    [
+     1,
+     2,
+     7,
+     8
+    ],
+    [
+     1,
+     2,
+     9,
+     9
+    ],
+    [
+     1,
+     3,
+     10,
+     10
+    ],
+    [
+     1,
+     4,
+     11,
+     11
+    ],
+    [
+     1,
+     5,
+     12,
+     13
+    ]
+   ]
+  }
+ }
 ]
